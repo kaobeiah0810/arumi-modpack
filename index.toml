@@ -321,7 +321,7 @@ metafile = true
 
 [[files]]
 file = "mods/collapsible-groups.pw.toml"
-hash = "a7483c5d75385f0da257da9566a9a563f08879b14f25e60273275aa6ffbc7851"
+hash = "c8e5acd2e17115b85488b113dc331f4fbe0759a5bb052fe560ca12555b3115e6"
 metafile = true
 
 [[files]]
