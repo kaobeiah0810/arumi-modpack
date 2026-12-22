@@ -1,0 +1,13 @@
+name = "Bank Storage"
+filename = "bankstorage-1.7.0+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RyNZlwbP/versions/MErzm9TU/bankstorage-1.7.0%2B1.21.jar"
+hash-format = "sha512"
+hash = "e2be3307e5d7496858f9b9c49406385eb264a782d3be0dbfcb8251d89e876000b090a064263bd033f2586318bf52d7ac26410616a30b2c2bef5e6c9489e919dc"
+
+[update]
+[update.modrinth]
+mod-id = "RyNZlwbP"
+version = "MErzm9TU"

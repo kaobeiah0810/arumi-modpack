@@ -1,0 +1,13 @@
+name = "MCM: Aircraft"
+filename = "mcm_aircraft-0.2.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "710763ac521705806f80ef469e1640d1928532e1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9435012
+project-id = 1766741

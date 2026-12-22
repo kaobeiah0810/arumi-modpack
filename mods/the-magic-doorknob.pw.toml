@@ -1,0 +1,13 @@
+name = "The Magic Doorknob"
+filename = "MagicDoorknob-1.21.1-2.0.1.2607.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c0d76d56b2b9fdb40795e2eb0a34064ec3864dbf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7866032
+project-id = 364139

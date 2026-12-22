@@ -1,0 +1,13 @@
+name = "MineColonies"
+filename = "minecolonies-1.1.1446-1.21.1-snapshot.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d8ce67bb72813b99a46f95a07884484dedf8b7e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10369528
+project-id = 245506

@@ -1,0 +1,13 @@
+name = "LittleTiles"
+filename = "LittleTiles_BETA_v1.6.0-pre247_mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RCRxC1tD/versions/Kwvg9OLW/LittleTiles_BETA_v1.6.0-pre247_mc1.21.1.jar"
+hash-format = "sha512"
+hash = "e06e66369f8f52b1aa2b1361301d5151ae55e0ed8f4a290d4b7eda27eacc24cef6a0e0c150639cfde7ad87fff15c9d90cabf83d8e6c1c509662da0910545f428"
+
+[update]
+[update.modrinth]
+mod-id = "RCRxC1tD"
+version = "Kwvg9OLW"

@@ -1,0 +1,13 @@
+name = "Pet Door"
+filename = "petdoor-1.0.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1f049c712bf4049471bd03ec13d46eda3d672bb9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9387662
+project-id = 1776688

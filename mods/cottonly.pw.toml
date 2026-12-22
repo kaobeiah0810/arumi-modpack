@@ -1,0 +1,13 @@
+name = "Cottonly"
+filename = "cottonly-neo-0.16.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1168ce70970981a3b378f8bbf35ea5b8cec24d32"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6647008
+project-id = 515461

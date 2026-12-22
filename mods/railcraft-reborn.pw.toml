@@ -1,0 +1,13 @@
+name = "Railcraft Reborn"
+filename = "railcraft-reborn-1.21.1-1.2.19.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rO6kKst6/versions/6IunTeGL/railcraft-reborn-1.21.1-1.2.19.jar"
+hash-format = "sha512"
+hash = "5afdef9463f7e551e3416330d44903ad3fd28637aece22a0af6883661af2aa62b96f5575e39d65ce44a903db1e60ae883f7ca2b108c702c606b4d936b9a866db"
+
+[update]
+[update.modrinth]
+mod-id = "rO6kKst6"
+version = "6IunTeGL"

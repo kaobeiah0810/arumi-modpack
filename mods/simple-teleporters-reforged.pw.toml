@@ -1,0 +1,13 @@
+name = "Simple Teleporters Reforged"
+filename = "SimpleTeleportersReforged-1.21.1-2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "56518cbab5359e2674759b848564389d12d86847"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8125319
+project-id = 998602

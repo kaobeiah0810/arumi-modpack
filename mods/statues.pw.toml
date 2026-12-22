@@ -1,0 +1,13 @@
+name = "Statues"
+filename = "Statues-1.21.1-0.4.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0bc8ad40cf4c477ffe7d4856764e06160197bf8e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7460370
+project-id = 253172

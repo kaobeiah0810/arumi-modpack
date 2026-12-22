@@ -1,0 +1,13 @@
+name = "Quick Paths"
+filename = "quickpaths-1.21.1-3.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "13e39add391576570b8243fbc676512418d3b590"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8211844
+project-id = 382877

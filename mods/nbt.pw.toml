@@ -1,0 +1,13 @@
+name = "Notable Bubble Text (NBT)"
+filename = "NotableBubbleText-1.21.1-4.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "79f50e8e9a90f68fa773c44c4dac1aa230e3526f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6307058
+project-id = 938890

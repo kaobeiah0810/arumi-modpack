@@ -1,0 +1,13 @@
+name = "Integrated Terminals"
+filename = "integratedterminals-1.21.1-neoforge-1.11.4-1161.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HmLJoQ1K/versions/w7EnjUwk/integratedterminals-1.21.1-neoforge-1.11.4-1161.jar"
+hash-format = "sha512"
+hash = "a6d70e760fccec9b8c4d90e9a633a7a5b395ffd8660a363d72f2b9d1081df2e7086e435976d263f1262161eff043d02610a47ee18856512b872043907a891437"
+
+[update]
+[update.modrinth]
+mod-id = "HmLJoQ1K"
+version = "w7EnjUwk"
