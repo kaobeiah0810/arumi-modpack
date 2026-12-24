@@ -14,6 +14,20 @@ file = "config/superbwarfare-server.toml"
 hash = "d3e9f8d75d31e3047ca0092f79b6ae53400766305c7a354fd526245847b5ea27"
 
 [[files]]
+file = "kubejs/assets/10-paratranslationpack.pw.toml"
+hash = "7db7e65862b380dff271f5516f0aa6ad48973c7153258172a6e27e8061d70440"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/20-modstranslationpack.pw.toml"
+hash = "0eb7b3ecbef7e13211f11ba4ec130bfbe1067a786f779c2a78791fb4c6849051"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/30-arumi-zh_tw.zip"
+hash = "bccfd65f9079a1b8906ea565947f9a68be4b6a7b44c9f87c63306dea6a9bbe53"
+
+[[files]]
 file = "mods/accelerated-decay.pw.toml"
 hash = "0c31f109b6c4dca94a153fbdd827bbd5f96149fd5c7863ba0ba41fcab801afe0"
 metafile = true

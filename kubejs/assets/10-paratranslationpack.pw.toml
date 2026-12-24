@@ -1,0 +1,8 @@
+name = "ParaTranslationPack"
+filename = "10-paratranslationpack.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7DO0XWSK/versions/4OGHdt3W/ParaTranslationPack-1.21.x.zip"
+hash-format = "sha512"
+hash = "8ba710808f8422b9ce611dc3ab9fe9326ad9a9f53c292df0b83985b480a462cf55a04bc07bb8b8148f02e75fcaa1258fe88d4fd2299f78e698ea5635b7066876"

@@ -1,0 +1,8 @@
+name = "ModsTranslationPack"
+filename = "20-modstranslationpack.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/cF5VXmkW/versions/KTajF4LS/ModsTranslationPack-1.21.zip"
+hash-format = "sha512"
+hash = "1d927ad93dfe4c277b95631e0361aa30f8690a643392c47108cb985c6a6ad834fd4ba854eaff79dbad1412adb13ed730aeae75decb128d40763e6120beec8d57"
