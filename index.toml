@@ -25,7 +25,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/30-arumi-zh_tw.zip"
-hash = "bccfd65f9079a1b8906ea565947f9a68be4b6a7b44c9f87c63306dea6a9bbe53"
+hash = "278bddf6093a487b6a5fc1f75144265e9a37954e9a6d57a61722e0ad70f2b9ca"
 
 [[files]]
 file = "mods/accelerated-decay.pw.toml"
