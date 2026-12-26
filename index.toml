@@ -15,7 +15,7 @@ preserve = true
 
 [[files]]
 file = "config/securitycraft-server.toml"
-hash = "70bdf5effaa81647fa660c2e47aadf2ec6ad5dd775869e2257a68f4533317ee0"
+hash = "3bc7c384f456a62d04bdc52c86ff1ddb1bf9874c18a8ac0d5e414ec4d1590fce"
 
 [[files]]
 file = "config/superbwarfare-server.toml"

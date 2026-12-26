@@ -7,7 +7,7 @@ smallerMineExplosion = false
 #Should mines explode if broken while in Creative mode?
 mineExplodesWhenInCreative = true
 #Set this to false if you want mines to not break blocks when they explode. If this is set to true, the blockExplosionDropDecay gamerule will be respected
-mineExplosionsBreakBlocks = false
+mineExplosionsBreakBlocks = true
 #At most from how many blocks away can a laser block connect to another laser block?
 # Default: 5
 # Range: > 0
