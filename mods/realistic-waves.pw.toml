@@ -1,0 +1,13 @@
+name = "Realistic Waves"
+filename = "whitecap-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ea95e1e0e71ad564cc69844dd2fcec7150b67108"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10605446
+project-id = 1616111

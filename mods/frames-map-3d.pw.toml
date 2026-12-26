@@ -1,0 +1,13 @@
+name = "Frames Map 3D"
+filename = "frames_map_3d-1.21.1-neoforge-21.1.259-1.0.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4844d170a93fd8ae508cbfb15291a174862b1c57"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10084423
+project-id = 1701541

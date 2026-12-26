@@ -1,0 +1,13 @@
+name = "Clapping Cat Meme"
+filename = "animated-cats-1.21.1-neoforge-1.0.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d1e8361b4b667726ac59c0ae7d08a26d6737b971"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10324487
+project-id = 1755033
