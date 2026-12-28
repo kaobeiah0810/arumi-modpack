@@ -1,8 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "7fe71d0b33583cf9a4ab66f8789b5c0e2aa72a2340a895986b57516cdf5da0c9"
+
+[[files]]
 file = "config/carryon-common.toml"
 hash = "f109e2f123e810a78198f78e01a337e96cb85b5b84a779fc1428704c67eee4da"
+
+[[files]]
+file = "config/create_extra_casing-common.toml"
+hash = "81972f578bcfaad40cd3b6e522378fd77159e3ce016dd766dc3fa86d57d72237"
 
 [[files]]
 file = "config/improvedmobs/client.toml"
@@ -71,6 +79,16 @@ hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
 
 [[files]]
+file = "mods/aero-reformation.pw.toml"
+hash = "be3a9e55e9f2db13f8779819268ff783bdabdd179a3281a3769813c0fcc636c3"
+metafile = true
+
+[[files]]
+file = "mods/aeroengine.pw.toml"
+hash = "3637f8c7e237525c908ef902ab13765be9b7c885e22a5ec0532561a13af7ba48"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
@@ -78,6 +96,11 @@ metafile = true
 [[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
+metafile = true
+
+[[files]]
+file = "mods/analog-audio.pw.toml"
+hash = "3caeedb410273feeb89f698736496094bd80a32fa37d5e17e5211d86f314c91a"
 metafile = true
 
 [[files]]
@@ -181,8 +204,8 @@ hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
 metafile = true
 
 [[files]]
-file = "mods/arumi-compat-1.0.0.jar"
-hash = "5924f4d826ea484b85c9fd25225baf7365cba36a586a0dcf79f4cabab707d8c1"
+file = "mods/arumi-compat-1.1.0.jar"
+hash = "135caccc8dbf1f2979536be02978eb081ae8d1879108bf76de8fccd9c95572df"
 
 [[files]]
 file = "mods/athena-ctm.pw.toml"
@@ -247,6 +270,16 @@ metafile = true
 [[files]]
 file = "mods/betterf3.pw.toml"
 hash = "c495c19a48e96ad7d32d8738a9209539968f7f41db7a5f8d20eed1b0f477fcad"
+metafile = true
+
+[[files]]
+file = "mods/bits-n-tracks-ce.pw.toml"
+hash = "119c8c1e38cdc052fbfb2e209f6d6c401f7814549cfb478250bd1727f2824d40"
+metafile = true
+
+[[files]]
+file = "mods/blocks-bogies.pw.toml"
+hash = "07f30551060d5eb77a36ad9eb26131751d790d8e43378faf4143c6f53f0da245"
 metafile = true
 
 [[files]]
@@ -320,8 +353,18 @@ hash = "414a58bba157ca4e565529c006a8637660644de1b2347f5452e1d7906b41c225"
 metafile = true
 
 [[files]]
+file = "mods/cc-sable.pw.toml"
+hash = "253a414e73f57c890ae5e03f49517191267b1bef0a89252ae1221748cd0de4f9"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
+metafile = true
+
+[[files]]
+file = "mods/cccbridge.pw.toml"
+hash = "0194091946d249681e33dd32a927122e844d4093c2f14165f2f99f92e028af11"
 metafile = true
 
 [[files]]
@@ -460,6 +503,11 @@ hash = "529db3d713e4ab48e128f74841f6f90f0f1aed44b57fdb1cc9475de69b59b77a"
 metafile = true
 
 [[files]]
+file = "mods/copycats-plus-aeronautics-weight.pw.toml"
+hash = "a1e68ec75524eb10a4522c27e3429a43c22861ac3c081686bd948a06bc4cfc91"
+metafile = true
+
+[[files]]
 file = "mods/copycats.pw.toml"
 hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
@@ -495,8 +543,68 @@ hash = "a4fc261260931f28bd822521ffa4082fb685cd79f1ae766d1407e9ca5be6a43e"
 metafile = true
 
 [[files]]
+file = "mods/create-access-denied.pw.toml"
+hash = "681f6ca6f8189dfc2d802c1852d8b0d5fef63f9f314f299da96be2887301ec91"
+metafile = true
+
+[[files]]
+file = "mods/create-additional-logistics.pw.toml"
+hash = "ba904d5c6a361b648fa7df9ecb8133ef6d1cdc596edb0be128b5562ebbdc14ae"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-automated-logistics.pw.toml"
+hash = "39c088076ac598ef07bb287d525160504cb3f6aad61931a45beecd7cf4d9b7c2"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-climbable-rope.pw.toml"
+hash = "c73ce549af38d330204d65ee56ab8967a52985bb1a91bb1b53ed9abf37a61051"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-dyeable-ropes.pw.toml"
+hash = "44803d96e9ecd4d21271440acd92cd1340508c3b3d0a6eded0595c2584c9c700"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-encased-fluid-pipes.pw.toml"
+hash = "479512c2f9a92f3149db5d118b0b9f4edb7599bca4c009224fb30694eb98b1b3"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-gyroscope-stabilizers.pw.toml"
+hash = "845db39ab8c05bcd2f047d7bd810ea0d27f027ebbaf7f8db872126e8bc89ee2d"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-physics-gantry.pw.toml"
+hash = "6f321d89a8a74792f812b0b5ee3fff940988ba0d922d49ec31abfd59b737575d"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
+hash = "1283aeb6a6a1c29a5918929e0865f02b21a05bd082977b48bfb8c2f599e1f62b"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-toolgun.pw.toml"
+hash = "49ed42c1a3af98408af158b7a85e31b72a33c4ee59d7f328579afb013407c71e"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-transmission-linkage.pw.toml"
+hash = "0444cab2b465f9a1ed5fff83edfe5453efe75a0b1257492e10302465897b3a93"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
 metafile = true
 
 [[files]]
@@ -505,8 +613,23 @@ hash = "d8ce3658ec0bcc86df8204e85706504f5a5866b1284be908039ff01b18e85e20"
 metafile = true
 
 [[files]]
+file = "mods/create-aquatic-ambitions.pw.toml"
+hash = "ad732ada7e42c44f0d5eaf45f5edfb7e90bc615ba6e50a3bb974250dfb36e83f"
+metafile = true
+
+[[files]]
+file = "mods/create-avionics.pw.toml"
+hash = "ff65012d212ed62438981a6117d1aa65a34e4695d7d6d658be80bfef3f979869"
+metafile = true
+
+[[files]]
 file = "mods/create-big-cannons.pw.toml"
 hash = "a0e9ff95570cd9af3374ca8b44aa095447baf94e565f46ae99819d52a9b48dc1"
+metafile = true
+
+[[files]]
+file = "mods/create-biotech.pw.toml"
+hash = "12ffe221a43b0a9212359b9911b88bf7a0668619e5a71697b50c601c87dbbc37"
 metafile = true
 
 [[files]]
@@ -515,8 +638,73 @@ hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
 metafile = true
 
 [[files]]
+file = "mods/create-bitterballen.pw.toml"
+hash = "5962817a5bfa39916bf67b091b28fd57c8547505378a238083f80e7640115b63"
+metafile = true
+
+[[files]]
+file = "mods/create-ca.pw.toml"
+hash = "64542ec61578b8e89ddc3724d9f7e5c0d8fa45a044472a7892463bb965fb9b69"
+metafile = true
+
+[[files]]
+file = "mods/create-cafe.pw.toml"
+hash = "b79238bd1e524932445f1eadbb6d4944a0890189f8ffc9499662db98c14aac63"
+metafile = true
+
+[[files]]
+file = "mods/create-cardboard-things.pw.toml"
+hash = "592425d1628c9430aeebfb4708650a50fcbe3db96d22b4d584fdb85939660f8d"
+metafile = true
+
+[[files]]
+file = "mods/create-cc-total-logistics.pw.toml"
+hash = "498118d8d811270df4b778dfc2834ede888a3183b96ad1d9d0dfddcf56a38ed1"
+metafile = true
+
+[[files]]
 file = "mods/create-central-kitchen.pw.toml"
 hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
+metafile = true
+
+[[files]]
+file = "mods/create-cheese.pw.toml"
+hash = "31b5a66deab4d30eb68dd850c7ff26044eb34085c79a5f9e191ba19af908b677"
+metafile = true
+
+[[files]]
+file = "mods/create-chocolate-fountain.pw.toml"
+hash = "96c9428f2a610d58e6ac47a9fc369159b6ca4dd59fe8b8b7a6a7caa8faf548d2"
+metafile = true
+
+[[files]]
+file = "mods/create-clothes.pw.toml"
+hash = "3482727060c121e9307eea0b6324a1768eba2eabd9e36b6b73e1f1f375c419e9"
+metafile = true
+
+[[files]]
+file = "mods/create-coasters-simulated.pw.toml"
+hash = "d5ec31a858ce86144784a0b35bd6ce390a5066aa8c3dfae986602620df5afbb4"
+metafile = true
+
+[[files]]
+file = "mods/create-coasters.pw.toml"
+hash = "d9c8cbf813d758f2348be11df7bae4bdc4ae2e42c2e723f12a2644964329e0f8"
+metafile = true
+
+[[files]]
+file = "mods/create-cobblestone.pw.toml"
+hash = "265c47a67d9e22610bcad5418fcdf0d08fc0f051822d8a744947c97fe451ea53"
+metafile = true
+
+[[files]]
+file = "mods/create-compact_transmission.pw.toml"
+hash = "e039ec0d1711ec6d177ad42829aa0eacd305de441b4c59c03006be3087845882"
+metafile = true
+
+[[files]]
+file = "mods/create-confectionery.pw.toml"
+hash = "33018abac3d5d96ba7774d9666a0f5d769974dd5c32487308f74744da3f1bcca"
 metafile = true
 
 [[files]]
@@ -530,8 +718,18 @@ hash = "0eaabd71feeb13bb51455fc6528adf953639fe70b17d9bb90d54bacd8f6377a8"
 metafile = true
 
 [[files]]
+file = "mods/create-curios-backtank.pw.toml"
+hash = "2e1efa7c86a060f1e6c6b26817389abaf0c88ebdc72361ff8667851d5c8175ba"
+metafile = true
+
+[[files]]
 file = "mods/create-deco.pw.toml"
 hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
+metafile = true
+
+[[files]]
+file = "mods/create-deep-dark.pw.toml"
+hash = "59ca697b09cd2339e6bbd524828fed73fa842083846e950a555aa081fedb6c63"
 metafile = true
 
 [[files]]
@@ -540,8 +738,18 @@ hash = "2e66c6b8dfb44b6e011076265ffa7bbb334da429ab889af7e0e0e8558108b129"
 metafile = true
 
 [[files]]
+file = "mods/create-design-n-decor-aeronautics-compat.pw.toml"
+hash = "66b1773528e21eb514eaf1e49ced6b4210e3c176defb586388955bd1ed13d25b"
+metafile = true
+
+[[files]]
 file = "mods/create-design-n-decor.pw.toml"
 hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
+metafile = true
+
+[[files]]
+file = "mods/create-designed-decor.pw.toml"
+hash = "d27841543d9b610362167c8fdaeb8249ac5212b1bb4293c9a455b2a58fcaba7b"
 metafile = true
 
 [[files]]
@@ -560,8 +768,18 @@ hash = "c308b557b01b6e6cc25ee8d6a1a7c78bca2b71be3ae645e40d10cf25259fabcd"
 metafile = true
 
 [[files]]
+file = "mods/create-easy-stock-ticker.pw.toml"
+hash = "258c71874af9d741d206ad5ebb2f8f708cbbc27be3ee2061c6e1f922cb310e50"
+metafile = true
+
+[[files]]
 file = "mods/create-encased.pw.toml"
 hash = "219c8225dfb1dd6096c1324993545041be6f6afabecf069f5074b75e0394c33b"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantable-machinery.pw.toml"
+hash = "ff95732644994b3b955de5b0c927b3caccce9d22c19e53b95da96b887cff2525"
 metafile = true
 
 [[files]]
@@ -570,8 +788,28 @@ hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
 metafile = true
 
 [[files]]
+file = "mods/create-extra-casing.pw.toml"
+hash = "e5467045036d4d8b0bb82b1ac72f49856c00b70c6ada012019f1639abf9bfd75"
+metafile = true
+
+[[files]]
+file = "mods/create-factory-controller.pw.toml"
+hash = "92aade8321c4ae83cc443d2e365f747fa4ff491c276f23527f3718c6f3ba9e0a"
+metafile = true
+
+[[files]]
 file = "mods/create-factory.pw.toml"
 hash = "24321b315a7cd5f164f65cf9b419629d1215cd7a081a98cde81e970a565785d5"
+metafile = true
+
+[[files]]
+file = "mods/create-fantasizing-again.pw.toml"
+hash = "14830188f4e3f612cfa1a56e89598730aa87aed4317f50c00f13c29344d74023"
+metafile = true
+
+[[files]]
+file = "mods/create-flight-control.pw.toml"
+hash = "eb189bb99bf89a6468090836a2323339d352f0b2e0a61944f6d23d072fe22ae7"
 metafile = true
 
 [[files]]
@@ -585,8 +823,38 @@ hash = "db683b65dc15a03dd6de2d34d5dc6ad0e3490744ced513a8cc584784ee9d3d8b"
 metafile = true
 
 [[files]]
+file = "mods/create-garnished.pw.toml"
+hash = "7c5ba6334cf31d9d5259c1ccec3e0d02b7351cfdb8f4c4f87ff788711051c3bd"
+metafile = true
+
+[[files]]
+file = "mods/create-goggles.pw.toml"
+hash = "5de2bbab0826b5241e16746b0b739ca5169b0a9df38181d58e8519e6ea7f535f"
+metafile = true
+
+[[files]]
+file = "mods/create-grappling-hooks.pw.toml"
+hash = "a1ba71a1615a6d65fe9c3da64c14a0fcc09092c153f053c4d2a3d6756f870b7e"
+metafile = true
+
+[[files]]
+file = "mods/create-harmonics.pw.toml"
+hash = "30ddc5e1982a7854e74c60a7f428b6f679524dcd762fdcb5975aecc417956aa3"
+metafile = true
+
+[[files]]
+file = "mods/create-horse-power.pw.toml"
+hash = "a12996b593450756ebe5b374f8d7ce8969d5460d5141a4ed956c44b3387c584d"
+metafile = true
+
+[[files]]
 file = "mods/create-integrated-farming.pw.toml"
 hash = "c9506b73dff84761324a0248757ebe255164a8c92f759360a4191e53e6228466"
+metafile = true
+
+[[files]]
+file = "mods/create-jei-compat.pw.toml"
+hash = "0bfe281ddfbe98454d57fb2227962065796717739d81a912a075b0c8df232c6b"
 metafile = true
 
 [[files]]
@@ -595,13 +863,83 @@ hash = "157b009cd9b2a7f55f2b7d0abdc2f9f7d49eade208a786c71cc6d2f8430bba4a"
 metafile = true
 
 [[files]]
+file = "mods/create-lift-n-load.pw.toml"
+hash = "77fe9aeb9f970359adfbe2b929ffc65b595dd5dbe48bc164c04601bbd19322fa"
+metafile = true
+
+[[files]]
+file = "mods/create-liquid-fuel.pw.toml"
+hash = "69fc8e5bb97d5ed685c2344572caa78498beb58cda9ab4735076426f0b555ea5"
+metafile = true
+
+[[files]]
 file = "mods/create-man-of-many-planes.pw.toml"
 hash = "2cc0e1f0bf03986c8ff89e27035ce0a4d23670c5d49c7a334ee2914495b9ab5e"
 metafile = true
 
 [[files]]
+file = "mods/create-mechanical-chicken.pw.toml"
+hash = "bc5c6f8ea0e3a739da6977506ebeece414c737066660134d3c2469be94677618"
+metafile = true
+
+[[files]]
+file = "mods/create-mechanical-companion.pw.toml"
+hash = "bb0261a22d16696bcd0b86b937b00dd49a8fe9fd8df08c7ba2818fc74d408004"
+metafile = true
+
+[[files]]
+file = "mods/create-mechanical-extruder.pw.toml"
+hash = "6e064a3988937e06dfa307c8c395c73461819f9135197bc30563c6f13d1f1da4"
+metafile = true
+
+[[files]]
+file = "mods/create-mechanical-spawner.pw.toml"
+hash = "8d9f6438c0e03857f55b3b6fe2383fb8393c01c8d41012cf5032fdedd184575a"
+metafile = true
+
+[[files]]
+file = "mods/create-metallurgy.pw.toml"
+hash = "12a90beeb5a46b46dfdc7ba2a5510107fbc60915e6cf1af129d365e20b99ce2d"
+metafile = true
+
+[[files]]
 file = "mods/create-misc-and-things.pw.toml"
 hash = "055a23471c72576d1f79e2edcd6a20bcaa59ac70c84480fc10069c6469b3f528"
+metafile = true
+
+[[files]]
+file = "mods/create-mixed-casing.pw.toml"
+hash = "f9c3390fd46f6a64e0620264b5a4812d034f00a99aed25e735fae2081979fbb2"
+metafile = true
+
+[[files]]
+file = "mods/create-mobile-packages.pw.toml"
+hash = "f341b8307a3a9efd08d777fb4e572351ca0dac96a280efbd6ecb0e838420f905"
+metafile = true
+
+[[files]]
+file = "mods/create-more-girder.pw.toml"
+hash = "a4df78f6f71d299dae9712c228eea9fb42748133877e464c52a1b0124f31fe00"
+metafile = true
+
+[[files]]
+file = "mods/create-more-linked-remote.pw.toml"
+hash = "12329706d9720921132457af6ccbef816018b850fbc7dbc9b53d983bce913592"
+metafile = true
+
+[[files]]
+file = "mods/create-more-package-couriers.pw.toml"
+hash = "3cf5c899fd967be701272b413207fe27bb360304085d7b27656dac17109f526e"
+metafile = true
+
+[[files]]
+file = "mods/create-more-parallel-pipes.pw.toml"
+hash = "fe642f391d1da67b5308987fb8ed3f4e1914d92bb181d8c05c6f5635e886b635"
+metafile = true
+
+[[files]]
+file = "mods/create-nether-industry.pw.toml"
+hash = "be47a52cb47a40eec583f0d9dc46e1cdd99974a9b21aee3f98cab75abe0954cf"
 metafile = true
 
 [[files]]
@@ -615,8 +953,28 @@ hash = "2385c4ef3ac2aa04e7a3ec1e6f63346149cc92eb68e4e839578fb90fd18f2e6a"
 metafile = true
 
 [[files]]
+file = "mods/create-old-infrastructure.pw.toml"
+hash = "0c9fa8b644fe03d6a040eaa6cab43623fd7b4a7fa8850d4f1428858c09f5c39e"
+metafile = true
+
+[[files]]
+file = "mods/create-optical.pw.toml"
+hash = "c42f5f98141fa759c4da854b0f11562d0907ccf130a7e522b04d5b574d191087"
+metafile = true
+
+[[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "10d3389f72e8e8f78518f5b6786ccec4e62dbad117491d2970e8e1f75e390251"
+metafile = true
+
+[[files]]
+file = "mods/create-ornithopter-glider.pw.toml"
+hash = "60c1fc541d1f0b66489fa9e01ca1134a4173eb7fd33063951762d466c4d920d3"
+metafile = true
+
+[[files]]
+file = "mods/create-pantographs-and-wires.pw.toml"
+hash = "601229dee391c9a16ad43a64318d2b6ff5b4c403582ef394bbd0568991218d43"
 metafile = true
 
 [[files]]
@@ -630,6 +988,11 @@ hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
 metafile = true
 
 [[files]]
+file = "mods/create-prismatic-shine.pw.toml"
+hash = "cbc7ea97d76516a5005a86388c65aaf36ff1e0558272c2e09a9533d3a4d5e82f"
+metafile = true
+
+[[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
 hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
@@ -640,6 +1003,61 @@ hash = "6b4dec337714fc0a642b808627c7d67f183ed48c47229fa7381026d68b78607e"
 metafile = true
 
 [[files]]
+file = "mods/create-rail-grinding.pw.toml"
+hash = "96cb3a63a8cea76798153bfeeedab94d487210040a07b08c2df0e401ea85c137"
+metafile = true
+
+[[files]]
+file = "mods/create-railways-navigator.pw.toml"
+hash = "b039f8e5e7a1882bf34689501e69a16583ed2aef7d36b40eb11ddd63732695c7"
+metafile = true
+
+[[files]]
+file = "mods/create-ratatouille.pw.toml"
+hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
+metafile = true
+
+[[files]]
+file = "mods/create-redstone-link-gui.pw.toml"
+hash = "7db61d90602e0c1e75329b4a41514a950bb97b63c0159e7caa01e34adfc1e3b6"
+metafile = true
+
+[[files]]
+file = "mods/create-rns.pw.toml"
+hash = "eda98b54aa329bb3f99671a839dd221b310d15c1fd68649a64a8ccd8eb5f279f"
+metafile = true
+
+[[files]]
+file = "mods/create-rockets.pw.toml"
+hash = "322f2afc96876bf2fd8531ad7351a8f57187b659feed38ab82aa4f1c00b67529"
+metafile = true
+
+[[files]]
+file = "mods/create-schematic-compute.pw.toml"
+hash = "caf3807aa86760ade00a49c0e9bf51375dffb9d89dac8d484244d11aca996142"
+metafile = true
+
+[[files]]
+file = "mods/create-security-program.pw.toml"
+hash = "fa055bd70b881f74c4e896c01d85a021f1298de584e5baabb3a86dd12130beb1"
+metafile = true
+
+[[files]]
+file = "mods/create-shuffle-filter.pw.toml"
+hash = "2d2083fc8d2149da8c43947c9577f69dcd0d05abbddf7347e33e7bca3ca94e64"
+metafile = true
+
+[[files]]
+file = "mods/create-sifting.pw.toml"
+hash = "464baff9adb918c7eb8fbfdb2efedeba5f1d3f6eebe87fc3fad5649e8e4ee18e"
+metafile = true
+
+[[files]]
+file = "mods/create-simulated-additions.pw.toml"
+hash = "269fd9857766e196a16c976e9c0b37210d4508573263a8302c4f1b058bccecd3"
+metafile = true
+
+[[files]]
 file = "mods/create-sky-village.pw.toml"
 hash = "52c16e839d26fb14ae1ceff26d16fd49f42db7658296b43c1161402e545f9cb8"
 metafile = true
@@ -647,6 +1065,16 @@ metafile = true
 [[files]]
 file = "mods/create-skyliners.pw.toml"
 hash = "2966c009f715b85039aa06cbb0bffd0d55a1984208229aaa6c45486fdba3a3d1"
+metafile = true
+
+[[files]]
+file = "mods/create-sound-of-steam.pw.toml"
+hash = "fec73520a52be1f88a6665d04a37295b28fc62f6b1477b479bf9fe3bb942c4db"
+metafile = true
+
+[[files]]
+file = "mods/create-springs.pw.toml"
+hash = "34953474ddd263ab9a4ebed2261f13b3e2a5eb45191e7b4c4108c860de46dcf9"
 metafile = true
 
 [[files]]
@@ -675,13 +1103,73 @@ hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
 metafile = true
 
 [[files]]
+file = "mods/create-teleporters.pw.toml"
+hash = "b27db5da7690090450706eadf1d9803e0f1f6447aaea1a647cc805479454e19a"
+metafile = true
+
+[[files]]
+file = "mods/create-the-air-war.pw.toml"
+hash = "422fd5cf73322f4379b04dc0a3d8dc952b8faeadd2f287d40e31db596db72c83"
+metafile = true
+
+[[files]]
 file = "mods/create-trading-floor.pw.toml"
 hash = "dd46758c8eb82deb6dcd56a9879dc5e583ff812245ebb357fd79053a60c58871"
 metafile = true
 
 [[files]]
+file = "mods/create-train-lights.pw.toml"
+hash = "00a55e1b78a6583adad5ab64db96425a19fa66e4bddac026f17fe9063dfad90f"
+metafile = true
+
+[[files]]
+file = "mods/create-train-parts.pw.toml"
+hash = "aa95da8759ede68e82ca40fefe20634ab5ecb809970e222895b6b13c3991ed80"
+metafile = true
+
+[[files]]
+file = "mods/create-train-perspective.pw.toml"
+hash = "5ad3b96c8dc48db10264f815291c9da51ca4b649f0591df3b5e9f6652925cfce"
+metafile = true
+
+[[files]]
+file = "mods/create-transmission.pw.toml"
+hash = "663f6f9ee22b3f7ce9f84542842319249fb28ca5a5e26039575834f1ea602d68"
+metafile = true
+
+[[files]]
+file = "mods/create-trimmed.pw.toml"
+hash = "2e0e167422dc70f6d92da6669020e1cfd4417e47118ea66bd8f566a3295c8040"
+metafile = true
+
+[[files]]
 file = "mods/create-tweaked-controllers.pw.toml"
 hash = "2c72104b4cf249d4f096f673293a41c199d611dc9b99a9055d463fa5cd90c7cd"
+metafile = true
+
+[[files]]
+file = "mods/create-ultimate-factory.pw.toml"
+hash = "34d808989e71221b8e01a44bc8031f20af1c94981acb0cba4669e0e58be69629"
+metafile = true
+
+[[files]]
+file = "mods/create-ultimine.pw.toml"
+hash = "c1d2531c4890309cf654f8ca40532042932fe7efd5779ebd6af797b226421888"
+metafile = true
+
+[[files]]
+file = "mods/create-vibrant-vaults.pw.toml"
+hash = "960645d7f385081b108208e58bbbdfc6b93288b7bd7da90e6f229a57b237234a"
+metafile = true
+
+[[files]]
+file = "mods/create-warnautics.pw.toml"
+hash = "ce23931993397323466ed37ebfeb28428fb1e015085ff68fefeaa0bda581a2b7"
+metafile = true
+
+[[files]]
+file = "mods/create-winery.pw.toml"
+hash = "8718f6d8d577f4654809d4f600d747e0b7ee36017e57f780a563f450e4f19bc8"
 metafile = true
 
 [[files]]
@@ -695,13 +1183,28 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
+file = "mods/create_oxidized.pw.toml"
+hash = "7e9e3d04c85d0a94a449245bae9239658e0fdeaf53043145c70d54070a38b9b0"
+metafile = true
+
+[[files]]
 file = "mods/createaddition.pw.toml"
 hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
+file = "mods/createfluidlogistic.pw.toml"
+hash = "f28b9eab124bcd1557942ffaf22a0ef23aafa697a5245c529f283af39d543aa3"
+metafile = true
+
+[[files]]
 file = "mods/createnuclear.pw.toml"
 hash = "446a3631f3fd84dfc49d79102149cc9ef42ae6bcdfd771ea6391b496db3649a2"
+metafile = true
+
+[[files]]
+file = "mods/createtreadmill.pw.toml"
+hash = "aa1b87b13b7bb772200dbf7e66b969e3233f1fc638c13aab17393db2567b7ba5"
 metafile = true
 
 [[files]]
@@ -775,8 +1278,18 @@ hash = "ff4171ef297c7296a7c878d5c79806848d083f37e6a39da3677b32a20b598476"
 metafile = true
 
 [[files]]
+file = "mods/deployer.pw.toml"
+hash = "c4670a77bf106b631d5eaa0338396593a2dcc725b7ff3ee43896b30485f09cc9"
+metafile = true
+
+[[files]]
 file = "mods/diegesis-api.pw.toml"
 hash = "a49b1911824adf5634881d889be2aa504f9db3fc24dd70e7f20dc53ab9fd6d6f"
+metafile = true
+
+[[files]]
+file = "mods/direct-chute.pw.toml"
+hash = "87d17b6f585dec07f2b0b70c4577d508610263806926d093a2334e3cb9fca48c"
 metafile = true
 
 [[files]]
@@ -787,6 +1300,11 @@ metafile = true
 [[files]]
 file = "mods/draconic-evolution.pw.toml"
 hash = "61dbbdcc41c7bf50540b8d1e83fdf61d9367f392690b45d3cdece8aad55370ac"
+metafile = true
+
+[[files]]
+file = "mods/dragonlib.pw.toml"
+hash = "0cb381bbf96625c9a5abe40304f8daa150939b40c711c01875b0ee18783290e2"
 metafile = true
 
 [[files]]
@@ -890,6 +1408,11 @@ hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
+file = "mods/escalated.pw.toml"
+hash = "528ae7ee97068e0250282f449ee8224ff6f3dfd3b66c50d7651590b43080c7a8"
+metafile = true
+
+[[files]]
 file = "mods/eternal-starlight.pw.toml"
 hash = "fbaa597e45fb0282081045515e512b2b92837d6f10a00ad467c9759aad803d99"
 metafile = true
@@ -912,6 +1435,21 @@ metafile = true
 [[files]]
 file = "mods/extended-ae.pw.toml"
 hash = "03494a76b42b1b79e4d36a93317b8e884cafdb7e08f6103ce47ecd4e4df57645"
+metafile = true
+
+[[files]]
+file = "mods/extended-wrenches.pw.toml"
+hash = "59cfcbd44968549b7dc2f6e13b691d50c9c65af6bad966b47e097c7c937e6cfc"
+metafile = true
+
+[[files]]
+file = "mods/extra-copycats.pw.toml"
+hash = "972cf82be646ff7dbf7c47d63a09e212d28d5113eff78d85ee831ec4c0c9a8c7"
+metafile = true
+
+[[files]]
+file = "mods/extra-gauges.pw.toml"
+hash = "077b420b4edb1727f8d76227ef80143c37a519e0f55de2cd1a38e59bac6b167d"
 metafile = true
 
 [[files]]
@@ -1165,8 +1703,18 @@ hash = "534542ea5df1738d5a0a4690fda61afd9c1bc04a2d7b35903218eb972b2d64ff"
 metafile = true
 
 [[files]]
+file = "mods/hots-aerostuff.pw.toml"
+hash = "a7e9187482cf225fbdb3769e860989040d41508106c4672c49439ed4f0d94af1"
+metafile = true
+
+[[files]]
 file = "mods/hyperbox.pw.toml"
 hash = "81b625eb40b9f6c968a550573d52e41457f4829e99c5f30c6a367a65602ef7c8"
+metafile = true
+
+[[files]]
+file = "mods/hypertube.pw.toml"
+hash = "f99e6cbd5e3f1838515edb52d3bce03c015fcabf4e160328a046816bebadba8e"
 metafile = true
 
 [[files]]
@@ -1260,6 +1808,11 @@ hash = "d4eb15bbb7ad77b86a1f7c63cf260dd8419892626b8a8eb3055b5373f0569ec6"
 metafile = true
 
 [[files]]
+file = "mods/jade-sable-compat.pw.toml"
+hash = "673bc79f4d42c7de3343a8e2933a3fbd355ba34e8a7ca06ffdae659bd57a8231"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
@@ -1340,6 +1893,11 @@ hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
 metafile = true
 
 [[files]]
+file = "mods/lamplib.pw.toml"
+hash = "8731bda148a2791a0ac90b14e907f4fef73096e70a0427543b3f3381b3dcefb8"
+metafile = true
+
+[[files]]
 file = "mods/laser-bridges-doors.pw.toml"
 hash = "6af296ff78973fdf2271077b82fcde1c177cec67a2c5c98c5dc3a23cb56c05e0"
 metafile = true
@@ -1357,6 +1915,16 @@ metafile = true
 [[files]]
 file = "mods/light-overlay.pw.toml"
 hash = "c9a79c8e684a727cfb60a1644a0306a3401375bdac808f4c9ba3f8321a9ff678"
+metafile = true
+
+[[files]]
+file = "mods/linear-bearing.pw.toml"
+hash = "e92248ff7e47d94175ee315550946858967e9f1076653468a1d10a6aa53a4d82"
+metafile = true
+
+[[files]]
+file = "mods/linear-bearings-fix.pw.toml"
+hash = "210e07b6cd9ef4bbd7bb6327f5c1903f2075a684240cc4f7a629d4afe73fa4e6"
 metafile = true
 
 [[files]]
@@ -1457,6 +2025,11 @@ metafile = true
 [[files]]
 file = "mods/measurements.pw.toml"
 hash = "5634fdbd968dfd9fd3bce683f3474d34dc5d7753ed87574d713c15b41f88e8f9"
+metafile = true
+
+[[files]]
+file = "mods/mechanicals-lib.pw.toml"
+hash = "c9e181185e3177d43fc9bd8d919288ac1bc0ce6b85e7049890f3eb231f5be10d"
 metafile = true
 
 [[files]]
@@ -1580,6 +2153,11 @@ hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
 metafile = true
 
 [[files]]
+file = "mods/movable-tracks.pw.toml"
+hash = "9bd78d5332debff02d8b141f9a2050c29a60e236b5a1917fdc3acb27c0bf7ce7"
+metafile = true
+
+[[files]]
 file = "mods/mowzies-mobs.pw.toml"
 hash = "02aa4dcb8fa24cffcd2182c66683c2a476a95abf53002373f953a49737a587e3"
 metafile = true
@@ -1652,6 +2230,11 @@ metafile = true
 [[files]]
 file = "mods/numismatics.pw.toml"
 hash = "840eb517a83c586b9f543ab9781d4c8529b6fedf2d679f411577c7a583e50fe5"
+metafile = true
+
+[[files]]
+file = "mods/occult-engineering.pw.toml"
+hash = "84cb2f1d090d544e250e0eeeb75aa7274578ef20c90db567ff3a290c24ce74f0"
 metafile = true
 
 [[files]]
@@ -1760,6 +2343,11 @@ hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
 
 [[files]]
+file = "mods/ponderer-lib.pw.toml"
+hash = "3f920413defc7afafdd7f5c1b969d83092ad50575eeb8307828ec2b8b0917c5f"
+metafile = true
+
+[[files]]
 file = "mods/potentials.pw.toml"
 hash = "b484f15d3353a7d4b3baf14b9da340c922299aead74f7f052dd886f49489d7fd"
 metafile = true
@@ -1772,6 +2360,11 @@ metafile = true
 [[files]]
 file = "mods/power-grid.pw.toml"
 hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
+metafile = true
+
+[[files]]
+file = "mods/pretty-in-pink.pw.toml"
+hash = "47563beaf6073dabfb48c0acb465afd119b663b39fc4ad7e148079f4bfe1082a"
 metafile = true
 
 [[files]]
@@ -1925,6 +2518,11 @@ hash = "ac9db8b319aa7a53d06c5209998dcf8a2d9a6bd17fbd14c3f6dd859727d434a7"
 metafile = true
 
 [[files]]
+file = "mods/sab.pw.toml"
+hash = "fa4dc46583e1d2ce3b4f4fbfef0b299dba92b077f68e6419d8eef126b4eff825"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
 metafile = true
@@ -2012,6 +2610,11 @@ metafile = true
 [[files]]
 file = "mods/solargeneration.pw.toml"
 hash = "ae3aee8575f377e7fc2b4b7cf555aedac8376c13d2eb8721ddc772c37e072376"
+metafile = true
+
+[[files]]
+file = "mods/some-assembly-required.pw.toml"
+hash = "04f06b630fb9479786c6b86696af543d7108b3dba50f651437c865d02e773a0f"
 metafile = true
 
 [[files]]
@@ -2205,6 +2808,11 @@ hash = "a7074e8e499d34f5ce633dbd33f818e376dd1941ec5b1d97a33acd019df69b5a"
 metafile = true
 
 [[files]]
+file = "mods/tradeworks.pw.toml"
+hash = "6ed475d3d2ca202170ae1c05b91acf0ceb9b30f32edb21df0b5d6d9f837fedf4"
+metafile = true
+
+[[files]]
 file = "mods/transfer-labels.pw.toml"
 hash = "7ef6673518b586d1def0d1df41e923681bccf5808f74b11bae291d6b8f876967"
 metafile = true
@@ -2242,6 +2850,11 @@ metafile = true
 [[files]]
 file = "mods/village-spawn-point.pw.toml"
 hash = "51e571c72327184c573943f19502d5050bdbeafb7072776df8d10bf3607a88e1"
+metafile = true
+
+[[files]]
+file = "mods/waystones-sable.pw.toml"
+hash = "c452c85bb210ec721793610924e61bd11d7c67b46815ac49106fd851dc1e877c"
 metafile = true
 
 [[files]]

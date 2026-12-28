@@ -1,0 +1,13 @@
+name = "Create Grappling Hooks"
+filename = "create_grappling_hooks-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zxlsvyWp/versions/kY3KfZPn/create_grappling_hooks-1.3.0.jar"
+hash-format = "sha512"
+hash = "8a107ca356eb5ebc116e4517decbedc6efd7cd21f07685bc1186b6caf13bb542a35caedb6a90ff59ecc53c0dbb6e02ae6ae59fd9e7271ad0003d94e095227531"
+
+[update]
+[update.modrinth]
+mod-id = "zxlsvyWp"
+version = "kY3KfZPn"

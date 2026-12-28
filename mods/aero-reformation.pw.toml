@@ -1,0 +1,13 @@
+name = "Aero-Reformation"
+filename = "aero_reformation-1.3.3.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EYJ4oFpq/versions/cUMsnTnr/aero_reformation-1.3.3.7.jar"
+hash-format = "sha512"
+hash = "ff5b6a21acc2a0a075782e4d485caf5561164be14f1a902b0ba95bd7dd4c420912047a9c4641e75c86a657d95a20a302dea244766d17dd945dc035af6fbafc5e"
+
+[update]
+[update.modrinth]
+mod-id = "EYJ4oFpq"
+version = "cUMsnTnr"

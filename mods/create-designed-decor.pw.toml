@@ -1,0 +1,13 @@
+name = "Create: Designed Decor"
+filename = "create_designed_decor-4.0.0-prerelease-1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4exet6R3/versions/1RtDMTDz/create_designed_decor-4.0.0-prerelease-1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "d24ffd03a2b4cb845cd276163ef1d059daeb2720ac2ed8584ad893b0a7613b22f4346f9e4a60dda7bf91623c84fd8fd6faef7252dc28881e46d87a37cc29483a"
+
+[update]
+[update.modrinth]
+mod-id = "4exet6R3"
+version = "1RtDMTDz"

@@ -1,0 +1,13 @@
+name = "Create: Biotech - 机械动力：生物科技"
+filename = "create_biotech-1.21.1-2.2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UW0IjVT0/versions/pH16U3hv/create_biotech-1.21.1-2.2.1.1.jar"
+hash-format = "sha512"
+hash = "0d76caef6bbe73e4b7a4a1ce89451dad204b720e9def7d4241375e70835541c4a27a5870f2c21e1aa503213210a373002e77020a4eb861d712ef587b71d4b3a0"
+
+[update]
+[update.modrinth]
+mod-id = "UW0IjVT0"
+version = "pH16U3hv"
