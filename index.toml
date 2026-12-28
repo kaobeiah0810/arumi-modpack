@@ -205,7 +205,7 @@ metafile = true
 
 [[files]]
 file = "mods/arumi-compat-1.1.0.jar"
-hash = "135caccc8dbf1f2979536be02978eb081ae8d1879108bf76de8fccd9c95572df"
+hash = "9dbf3d34d3a4b6f4a77313bc288a31dec352ed6d3b5d9e215d78b5013926aee1"
 
 [[files]]
 file = "mods/athena-ctm.pw.toml"
